@@ -1,0 +1,212 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SyncXora 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-09 21:00+0000\n"
+"PO-Revision-Date: 2026-08-09 21:00+0000\n"
+"Last-Translator: Devanta\n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "SyncXora"
+msgstr "SyncXora"
+
+msgid "External connection"
+msgid_plural "External connections"
+msgstr[0] "Conexión externa"
+msgstr[1] "Conexiones externas"
+
+msgid "Sync query"
+msgid_plural "Sync queries"
+msgstr[0] "Consulta de sincronización"
+msgstr[1] "Consultas de sincronización"
+
+msgid "Field mapping"
+msgid_plural "Field mappings"
+msgstr[0] "Mapeo de campos"
+msgstr[1] "Mapeos de campos"
+
+msgid "Sync log"
+msgid_plural "Sync logs"
+msgstr[0] "Log de sincronización"
+msgstr[1] "Logs de sincronización"
+
+msgid "Connections"
+msgstr "Conexiones"
+
+msgid "Queries"
+msgstr "Consultas"
+
+msgid "Mappings"
+msgstr "Mapeos"
+
+msgid "Use the tabs to manage connections, SQL queries and field mappings."
+msgstr "Usa las pestañas para gestionar conexiones, consultas SQL y mapeos de campos."
+
+msgid "Add connection"
+msgstr "Añadir conexión"
+
+msgid "Add query"
+msgstr "Añadir consulta"
+
+msgid "Add mapping"
+msgstr "Añadir mapeo"
+
+msgid "Driver"
+msgstr "Driver"
+
+msgid "Host"
+msgstr "Host"
+
+msgid "Port"
+msgstr "Puerto"
+
+msgid "Database"
+msgstr "Base de datos"
+
+msgid "Options (JSON)"
+msgstr "Opciones (JSON)"
+
+msgid "Leave blank to keep current"
+msgstr "Dejar vacío para mantener la actual"
+
+msgid "Test connection"
+msgstr "Probar conexión"
+
+msgid "Invalid driver"
+msgstr "Driver inválido"
+
+msgid "Host, database and user are required"
+msgstr "Host, base de datos y usuario son obligatorios"
+
+msgid "Connection successful"
+msgstr "Conexión exitosa"
+
+msgid "SQL query (SELECT only)"
+msgstr "Consulta SQL (solo SELECT)"
+
+msgid "Run preview"
+msgstr "Ejecutar preview"
+
+msgid "Validate the SELECT before saving"
+msgstr "Valida el SELECT antes de guardar"
+
+msgid "Select an external connection first"
+msgstr "Selecciona primero una conexión externa"
+
+msgid "Query preview"
+msgstr "Vista previa de la consulta"
+
+msgid "Load fields from query"
+msgstr "Cargar campos de la consulta"
+
+msgid "For each query column, choose the GLPI User field that will receive the value."
+msgstr "Para cada columna de la consulta, elige el campo GLPI Usuario que recibirá el valor."
+
+msgid "Source field (query)"
+msgstr "Campo origen (query)"
+
+msgid "Select a query and click “Load fields from query”."
+msgstr "Selecciona una consulta y pulsa “Cargar campos de la consulta”."
+
+msgid "Select a sync query first"
+msgstr "Selecciona primero una consulta de sincronización"
+
+msgid "Target itemtype"
+msgstr "Itemtype destino"
+
+msgid "On conflict"
+msgstr "Ante conflicto"
+
+msgid "Update"
+msgstr "Actualizar"
+
+msgid "Skip"
+msgstr "Omitir"
+
+msgid "Automatic sync (cron)"
+msgstr "Sincronización automática (cron)"
+
+msgid "Dedupe source field"
+msgstr "Campo externo de validación"
+
+msgid "Dedupe GLPI field"
+msgstr "Campo GLPI de validación"
+
+msgid "Field mapping"
+msgstr "Mapeo de campos"
+
+msgid "Source field"
+msgstr "Campo origen"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "GLPI field"
+msgstr "Campo GLPI"
+
+msgid "Synchronize now"
+msgstr "Sincronizar ahora"
+
+msgid "Synchronize"
+msgstr "Sincronizar"
+
+msgid "External sync"
+msgstr "Sincronización externa"
+
+msgid "Executed by"
+msgstr "Ejecutado por"
+
+msgid "Changes"
+msgstr "Cambios"
+
+msgid "No sync history"
+msgstr "Sin historial de sincronización"
+
+msgid "Only SELECT queries are allowed"
+msgstr "Solo se permiten consultas SELECT"
+
+msgid "Multiple SQL statements are not allowed"
+msgstr "No se permiten múltiples sentencias SQL"
+
+msgid "Forbidden SQL keyword detected"
+msgstr "Palabra clave SQL prohibida detectada"
+
+msgid "Run active SyncXora mappings"
+msgstr "Ejecutar mapeos activos de SyncXora"
+
+msgid "SyncXora connections & mappings"
+msgstr "Conexiones y mapeos SyncXora"
+
+msgid "SyncXora run synchronization"
+msgstr "Ejecutar sincronización SyncXora"
+
+msgid "Sync completed: %d inserted, %d updated, %d skipped, %d errors"
+msgstr "Sincronización completada: %d insertados, %d actualizados, %d omitidos, %d errores"
+
+msgid "Inserted"
+msgstr "Insertados"
+
+msgid "Updated"
+msgstr "Actualizados"
+
+msgid "Skipped"
+msgstr "Omitidos"
+
+msgid "Errors"
+msgstr "Errores"
+
+msgid "Save column types"
+msgstr "Guardar tipos de columna"
+
+msgid "%d row(s) previewed"
+msgstr "%d fila(s) en preview"

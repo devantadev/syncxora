@@ -1,0 +1,76 @@
+/* SyncXora */
+
+.syncxora-preview-wrap {
+  max-height: 480px;
+  overflow: auto;
+  width: 100%;
+}
+
+#syncxora-test-result.ok {
+  color: var(--tblr-success);
+}
+
+#syncxora-test-result.err {
+  color: var(--tblr-danger);
+}
+
+.syncxora-mapping-block {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0.75rem 1rem 1.25rem;
+  clear: both;
+}
+
+.syncxora-mapping-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.syncxora-mapping-fields {
+  display: block;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.syncxora-mapping-title {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.syncxora-mapping-help {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 0.75rem;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.syncxora-mapping-block .table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.syncxora-mapping-block table.table {
+  width: 100%;
+  table-layout: auto;
+}
+
+.syncxora-mapping-block table.table td,
+.syncxora-mapping-block table.table th {
+  display: table-cell !important;
+  width: auto;
+  white-space: normal;
+  vertical-align: middle;
+}
+
+.syncxora-mapping-actions {
+  margin-top: 1rem;
+}

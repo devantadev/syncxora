@@ -1,0 +1,6 @@
+/.phpunit.cache/
+/vendor/
+composer.lock
+*.mo
+.DS_Store
+Thumbs.db

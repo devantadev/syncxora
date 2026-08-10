@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <name>SyncXora</name>
+    <key>syncxora</key>
+    <state>stable</state>
+    <description>
+        <short>
+            <en>Synchronize GLPI data from external databases</en>
+            <es>Sincroniza datos de GLPI desde bases de datos externas</es>
+        </short>
+        <long>
+            <en>SyncXora connects to external databases (MySQL, PostgreSQL, SQL Server), runs read-only SQL queries, maps fields to GLPI itemtypes, and synchronizes records manually or via CronTask with a dedicated history tab.</en>
+            <es>SyncXora se conecta a bases de datos externas (MySQL, PostgreSQL, SQL Server), ejecuta consultas SQL de solo lectura, mapea campos a itemtypes de GLPI y sincroniza registros de forma manual o mediante CronTask, con una pestaña de histórico dedicada.</es>
+        </long>
+    </description>
+    <homepage>https://github.com/devantadev/syncxora</homepage>
+    <download>https://github.com/devantadev/syncxora/releases</download>
+    <issues>https://github.com/devantadev/syncxora/issues</issues>
+    <readme>https://github.com/devantadev/syncxora/blob/main/README.md</readme>
+    <authors>
+        <author>Devanta</author>
+    </authors>
+    <versions>
+        <version>
+            <num>1.0.0</num>
+            <compatibility>~10.0</compatibility>
+        </version>
+    </versions>
+    <langs>
+        <lang>en_GB</lang>
+        <lang>es_ES</lang>
+    </langs>
+    <license>GPL v3</license>
+    <tags>
+        <en>
+            <tag>synchronization</tag>
+            <tag>database</tag>
+            <tag>import</tag>
+        </en>
+        <es>
+            <tag>sincronizacion</tag>
+            <tag>base-de-datos</tag>
+            <tag>importacion</tag>
+        </es>
+    </tags>
+</root>
